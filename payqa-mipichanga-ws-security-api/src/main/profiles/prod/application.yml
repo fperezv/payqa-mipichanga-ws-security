@@ -1,0 +1,11 @@
+spring:
+  cloud:
+    config:
+      password: ${CONFIG_SERVER_PASS}
+      username: payqa-mipichanga-ws-security
+      uri: https://config-server.payqa.dev
+      fail-fast: true
+  config:
+    import: 'configserver:'
+  application:
+    name: payqa-mipichanga-ws-security
